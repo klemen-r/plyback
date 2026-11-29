@@ -41,8 +41,17 @@ fn fixture(mode: &str) -> (tempfile::TempDir, PathBuf) {
     let path = dir
         .path()
         .join(format!("{mode}{}", if cfg!(windows) { ".exe" } else { "" }));
-    std::fs::copy(compiled, &path).unwrap();
+    link_executable(compiled, &path);
     (dir, path)
+}
+
+/// A hard link opens no writable descriptor. Copying would, and on Linux a child forked by a
+/// parallel test can inherit that descriptor until it execs, so spawning the copy fails with
+/// ETXTBSY ("Text file busy"). Falls back to a copy where links are unavailable.
+fn link_executable(source: &std::path::Path, target: &std::path::Path) {
+    if std::fs::hard_link(source, target).is_err() {
+        std::fs::copy(source, target).unwrap();
+    }
 }
 
 #[test]
@@ -133,7 +142,7 @@ fn cache_separates_engine_identity_time_budget_and_halfmove() {
     } else {
         "other-fish"
     });
-    std::fs::copy(&path, &other_path).unwrap();
+    link_executable(&path, &other_path);
     let mut other = Engine::with_path(other_path.clone(), 1, 16).unwrap();
     other.attach_database(db.clone());
     other.search(&base, &cancel).unwrap();
