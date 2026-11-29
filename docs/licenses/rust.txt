@@ -5489,7 +5489,7 @@ SOFTWARE.
 
 
 ================================================================================
-clap_derive 4.6.7
+clap_derive 4.6.9
 License: MIT OR Apache-2.0
 Source: https://github.com/clap-rs/clap
 
@@ -5955,7 +5955,7 @@ SOFTWARE.
 
 
 ================================================================================
-clap 4.6.7
+clap 4.6.9
 License: MIT OR Apache-2.0
 Source: https://github.com/clap-rs/clap
 
@@ -23701,7 +23701,7 @@ DEALINGS IN THE SOFTWARE.
 
 
 ================================================================================
-rand 0.10.3
+rand 0.10.4
 License: MIT OR Apache-2.0
 Source: https://github.com/rust-random/rand
 
@@ -23961,7 +23961,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
 ================================================================================
-regex-automata 0.4.18
+regex-automata 0.4.19
 License: MIT OR Apache-2.0
 Source: https://github.com/rust-lang/regex
 
@@ -24199,7 +24199,7 @@ DEALINGS IN THE SOFTWARE.
 
 
 ================================================================================
-regex-syntax 0.8.11
+regex-syntax 0.8.12
 License: MIT OR Apache-2.0
 Source: https://github.com/rust-lang/regex
 
@@ -24437,7 +24437,7 @@ DEALINGS IN THE SOFTWARE.
 
 
 ================================================================================
-regex 1.13.1
+regex 1.13.2
 License: MIT OR Apache-2.0
 Source: https://github.com/rust-lang/regex
 
@@ -25617,7 +25617,7 @@ Source: https://github.com/conradkleinespel/rtoolbox
 
 
 ================================================================================
-rusqlite 0.42.0
+rusqlite 0.43.0
 License: MIT
 Source: https://github.com/rusqlite/rusqlite
 
@@ -32048,7 +32048,7 @@ DEALINGS IN THE SOFTWARE.
 
 
 ================================================================================
-syn 3.0.9
+syn 3.0.10
 License: MIT OR Apache-2.0
 Source: https://github.com/dtolnay/syn
 
